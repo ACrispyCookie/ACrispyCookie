@@ -25,7 +25,7 @@ Outside coursework, I became interested in infrastructure and networks, which le
 I have also explored security from multiple angles, including hardware security and wireless communications projects (and even when homelabbing to some extent), while continuing to work on graphics and interactive systems through Minecraft, OpenGL, visual demos, and simulation work. More recently, low-level software and HPC pulled me toward GPU programming, CUDA optimization, and a larger collaborative project: building our own GPGPU around RISC-V cores with software support.
 
 **Currently working on:**
-- **[GPGPU](https://github.com/ACrispyCookie/GPGPU)** — RISC-V-core GPGPU with software support.
+- **[GPGPU](https://github.com/RISCV-GPGPU/GPGPU)** — RISC-V-core GPGPU with software support.
 - **Homelab** — self-hosted infrastructure, automation, and networking experiments.
 
 **You can check out the GPGPU live on an actual FPGA on my [FPGA playground](https://fpga.njason.dev/) hosted on my Homelab!**
@@ -34,7 +34,7 @@ I have also explored security from multiple angles, including hardware security 
 
 <table>
 <tr>
-<td width="50%" align="center"><a href="https://github.com/ACrispyCookie/GPGPU"><img src="assets/cards/gpgpu.svg" alt="RISC-V GPGPU: our 32-core RISC-V GPGPU, running on a real FPGA" width="100%" /></a></td>
+<td width="50%" align="center"><a href="https://github.com/RISCV-GPGPU/GPGPU"><img src="assets/cards/gpgpu.svg" alt="RISC-V GPGPU: our 32-core RISC-V GPGPU, running on a real FPGA" width="100%" /></a></td>
 <td width="50%" align="center"><a href="https://github.com/ACrispyCookie/ECE415-High-Performance-Computing"><img src="assets/cards/hpc.svg" alt="N-body on GPUs: 2,910× faster than the single-core version" width="100%" /></a></td>
 </tr>
 <tr>
@@ -55,7 +55,7 @@ I have also explored security from multiple angles, including hardware security 
 
 | Area | Repositories / work |
 | --- | --- |
-| **Computer Architecture** | [GPGPU](https://github.com/ACrispyCookie/GPGPU), [ECE494 Microprocessor Design](https://github.com/ACrispyCookie/ECE494-Microprocessor-Design) |
+| **Computer Architecture** | [GPGPU](https://github.com/RISCV-GPGPU/GPGPU), [ECE494 Microprocessor Design](https://github.com/ACrispyCookie/ECE494-Microprocessor-Design) |
 | **HPC / CUDA** | [ECE415 High-Performance Computing](https://github.com/ACrispyCookie/ECE415-High-Performance-Computing) |
 | **Distributed + OS** | [ECE348 Distributed Systems](https://github.com/ACrispyCookie/ECE348-Distributed-Systems), [ECE318 Operating Systems](https://github.com/ACrispyCookie/ECE318-Operating-Systems), [ECE321 Concurrent Programming](https://github.com/ACrispyCookie/ECE321-Concurrent-Programming) |
 | **FPGA / embedded / digital** | [Live FPGA Lab](https://github.com/ACrispyCookie/Live-FPGA-Lab), [DVD Logo on FPGA](https://github.com/ACrispyCookie/DVD-Logo-FPGA), [ECE333 Digital Systems Lab](https://github.com/ACrispyCookie/ECE333-Digital-Systems-Lab), [ECE340 Embedded Systems](https://github.com/ACrispyCookie/ECE340-Embedded-Systems), [ECE219 Computer Organization](https://github.com/ACrispyCookie/ECE219-Computer-Organization) |
